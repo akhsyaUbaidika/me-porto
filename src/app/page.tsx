@@ -23,6 +23,7 @@ type Project = {
   impact: string
   stack: string[]
   actions: ProjectAction[]
+  video?: string
 }
 
 const projects: Project[] = [
@@ -30,6 +31,8 @@ const projects: Project[] = [
     title: "PMII UNPAM Platform",
 
     year: "2025",
+
+    video: "https://www.youtube.com/embed/UpBu4Ea5rNU",
 
     image:
       "https://fdrpzuulgsjcdscsyzgu.supabase.co/storage/v1/object/public/img/pmiiunpamcom-cover.webp",
@@ -161,9 +164,9 @@ export default function HomePage() {
         <section className="pt-24">
           <div className="flex items-center gap-5">
             <img
-              src="https://fdrpzuulgsjcdscsyzgu.supabase.co/storage/v1/object/public/img/profile-square.webp"
+              src="https://fdrpzuulgsjcdscsyzgu.supabase.co/storage/v1/object/public/img/light-profile-square.webp"
               alt="Akhsya Ubaidika"
-              className="h-20 w-20 rounded-full object-cover grayscale"
+              className="h-20 w-20 rounded-full object-cover grayscale-[80%]"
             />
 
             <div>
@@ -484,6 +487,29 @@ export default function HomePage() {
                 }`}>
                 {selectedProject.description}
               </p>
+
+              {/* DEMO VIDEO */}
+              {selectedProject.video && (
+                <div className="mt-10">
+
+                  <p className="text-sm uppercase tracking-[0.2em] text-zinc-400">
+                    Demo
+                  </p>
+
+                  <div className="mt-5 max-w-2xl overflow-hidden rounded-3xl border border-zinc-200">
+
+                    <iframe
+                      src={selectedProject.video}
+                      title={`${selectedProject.title} Demo`}
+                      className="aspect-video w-full"
+                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                      allowFullScreen
+                    />
+
+                  </div>
+
+                </div>
+              )}
 
               {/* STACK */}
               <div className="mt-10">
