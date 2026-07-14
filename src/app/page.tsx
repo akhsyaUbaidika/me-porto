@@ -64,6 +64,37 @@ const projects: Project[] = [
   },
 
   {
+    title: "Inventory Forecasting System",
+
+    year: "2025",
+
+
+    video: "https://www.youtube.com/embed/IybhoK4HZrM?si=yKse18s4Sv3MakwV",
+
+    image:
+      "https://fdrpzuulgsjcdscsyzgu.supabase.co/storage/v1/object/public/img/kulinastock-cover.webp",
+
+    description:
+      "Inventory management system designed to optimize stock availability through demand forecasting, transaction tracking, and intelligent replenishment planning.",
+
+    impact:
+      "Helped streamline inventory operations by providing accurate demand predictions, stock monitoring, and actionable replenishment insights.",
+    stack: [
+      "Next.js",
+      "Supabase",
+      "Holt-Winters",
+      "REST API",
+      "TailwindCSS",
+    ],
+
+    actions: [
+      {
+        label: "View Case Study",
+        href: "/projects/inventory-forecasting",
+      },
+    ],
+  },
+  {
     title: "Employee Management REST API",
 
     year: "2024",
@@ -93,36 +124,6 @@ const projects: Project[] = [
     ],
   },
 
-  {
-    title: "Inventory Forecasting System",
-
-    year: "2025",
-
-
-    video: "https://www.youtube.com/embed/IybhoK4HZrM?si=yKse18s4Sv3MakwV",
-
-    image:
-      "https://fdrpzuulgsjcdscsyzgu.supabase.co/storage/v1/object/public/img/inventory-forecasting-cover.webp",
-
-    description:
-      "Forecasting-based inventory platform for stock prediction, reporting, and operational decision support.",
-
-    impact:
-      "Improved inventory planning visibility and operational insight through centralized forecasting workflows and reporting systems.",
-
-    stack: [
-      "Next.js",
-      "Supabase",
-      "Forecasting Logic",
-    ],
-
-    actions: [
-      {
-        label: "View Case Study",
-        href: "/projects/inventory-forecasting",
-      },
-    ],
-  },
 ]
 
 
