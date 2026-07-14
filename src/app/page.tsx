@@ -98,6 +98,9 @@ const projects: Project[] = [
 
     year: "2025",
 
+
+    video: "https://www.youtube.com/embed/IybhoK4HZrM?si=yKse18s4Sv3MakwV",
+
     image:
       "https://fdrpzuulgsjcdscsyzgu.supabase.co/storage/v1/object/public/img/inventory-forecasting-cover.webp",
 
