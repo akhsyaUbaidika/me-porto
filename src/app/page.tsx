@@ -343,7 +343,7 @@ export default function HomePage() {
         <section className="flex justify-center pt-20">
 
           <a
-            href="https://drive.google.com/file/d/13rta4lT3q9NgXWwMK-eDMHb3Vq10uByb/view"
+            href="/resume"
             target="_blank"
             className="group relative inline-flex items-center overflow-hidden rounded-full"
           >
